@@ -1,0 +1,28 @@
+{
+  "name": "dsh-zhihu-topic-miner",
+  "version": "0.1.0",
+  "description": "从一篇写得顺手的知乎文章内部挖掘后续选题；每篇单独委派，输出至少五个可追溯的候选。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "README.md"
+  ],
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "zhihu", "topic-mining"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
